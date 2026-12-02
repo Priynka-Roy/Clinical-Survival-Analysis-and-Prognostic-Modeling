@@ -1,5 +1,7 @@
 # SurvivalCare
 
+[Open the live Streamlit app](https://survivalcare-priynka-roy.streamlit.app/)
+
 **Clinical Survival Analysis & Prognostic Modeling** — Project 5 in Priynka Roy's data science portfolio.
 
 An educational R Shiny application investigating how researchers estimate recurrence-free survival and examine prognostic factors when clinical follow-up is incomplete. It combines historical German breast cancer data with a reproducible Monte Carlo study of confidence interval reliability.
@@ -73,7 +75,7 @@ Original project code is MIT licensed. The dataset and package retain their upst
 
 References: [official dataset documentation](https://stat.ethz.ch/R-manual/R-devel/library/survival/html/gbsg.html); [Royston & Altman (2013), BMC Medical Research Methodology 13:33](https://doi.org/10.1186/1471-2288-13-33); [Posit Connect Cloud Shiny deployment](https://docs.posit.co/connect-cloud/how-to/r/shiny-r.html).
 
-Published GitHub: [Priynka-Roy/Clinical-Survival-Analysis-and-Prognostic-Modeling](https://github.com/Priynka-Roy/Clinical-Survival-Analysis-and-Prognostic-Modeling), branch `main`. Live app URL: **not deployed**. Current status: [delivery record](docs/STATUS.md).
+Published GitHub: [Priynka-Roy/Clinical-Survival-Analysis-and-Prognostic-Modeling](https://github.com/Priynka-Roy/Clinical-Survival-Analysis-and-Prognostic-Modeling), branch `main`. Live Streamlit app: [SurvivalCare](https://survivalcare-priynka-roy.streamlit.app/). Current status: [delivery record](docs/STATUS.md).
 
 ## Streamlit web app
 
