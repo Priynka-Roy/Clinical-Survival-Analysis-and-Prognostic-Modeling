@@ -14,7 +14,14 @@ jobs:
         with:
           r-version: renv
           use-public-rspm: true
+      # Use renv's lockfile restore rather than an alternate package solver.
+      # A Windows restore selected xfun 0.63 for the pinned knitr 1.49,
+      # causing an unavailable xfun::attr export before tests could run.
       - uses: r-lib/actions/setup-renv@v2
+        env:
+          RENV_CONFIG_PAK_ENABLED: "false"
+        with:
+          cache-version: 2
       - name: Statistical and Shiny tests
         run: Rscript tests/run_tests.R
       - name: Rebuild clinical artifacts
